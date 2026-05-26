@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="720" viewBox="0 0 900 720" role="img" aria-label="A beauty and fashion style board">
+  <rect width="900" height="720" fill="#fff4f5"/>
+  <rect x="84" y="74" width="732" height="572" rx="32" fill="#ffffff"/>
+  <rect x="128" y="118" width="254" height="336" rx="24" fill="#edf7f3"/>
+  <circle cx="255" cy="220" r="64" fill="#f8cdd1"/>
+  <path d="M178 406c15-76 52-114 78-114s65 38 80 114" fill="#a83e55"/>
+  <path d="M223 274c19 16 45 16 64 0 0 31-12 54-32 54s-32-23-32-54Z" fill="#44263a" opacity=".16"/>
+  <rect x="426" y="118" width="218" height="156" rx="22" fill="#44263a"/>
+  <path d="M477 238c15-54 45-82 76-82s59 28 74 82" fill="#f8cdd1"/>
+  <path d="M515 156h75l-16 88h-43l-16-88Z" fill="#fff4f5"/>
+  <rect x="672" y="118" width="100" height="156" rx="22" fill="#edf7f3"/>
+  <circle cx="722" cy="166" r="27" fill="#7b9b88"/>
+  <circle cx="722" cy="226" r="27" fill="#a83e55"/>
+  <rect x="426" y="318" width="346" height="88" rx="22" fill="#fff4f5" stroke="#f8cdd1" stroke-width="4"/>
+  <rect x="458" y="350" width="72" height="24" rx="12" fill="#f8cdd1"/>
+  <rect x="552" y="350" width="72" height="24" rx="12" fill="#7b9b88"/>
+  <rect x="646" y="350" width="72" height="24" rx="12" fill="#44263a"/>
+  <rect x="426" y="454" width="152" height="148" rx="22" fill="#edf7f3"/>
+  <path d="M474 566h56l-12-78h-32l-12 78Z" fill="#a83e55"/>
+  <rect x="620" y="454" width="152" height="148" rx="22" fill="#fff4f5" stroke="#f8cdd1" stroke-width="4"/>
+  <circle cx="696" cy="528" r="38" fill="#f8cdd1"/>
+  <path d="M666 555c20-18 40-18 60 0" stroke="#44263a" stroke-width="10" stroke-linecap="round" fill="none" opacity=".5"/>
+</svg>
